@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **riyas-f/riyas-f** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -13,4 +12,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
+![dancing-gopher](https://github.com/user-attachments/assets/be9a3be9-5927-44e8-bc68-594f98ebc3f2)
